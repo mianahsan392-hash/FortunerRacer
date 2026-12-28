@@ -1,0 +1,294 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		330A738E5EFB3362BCFA1187 /* FortunerRacerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A344A7DA64F90303F213AF1F /* FortunerRacerApp.swift */; };
+		92D510D06CF1B002C3E4099B /* Vehicle.swift in Sources */ = {isa = PBXBuildFile; fileRef = B818C09D146BCD5F0B7580A1 /* Vehicle.swift */; };
+		16F6CF6AD7F4DABC844AC6EB /* CarPhysics.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC3F1C2B530718BF04778535 /* CarPhysics.swift */; };
+		3EEBF23BDC54230B6F654438 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D135B5894780785973C2B63 /* GameState.swift */; };
+		ED069EAE34DCB73E67287549 /* CarTextures.swift in Sources */ = {isa = PBXBuildFile; fileRef = C97846C75F3ECEE686C33EFB /* CarTextures.swift */; };
+		755C5B52C218294283719ED7 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B04A72E72C7041FEDC508F8 /* GameScene.swift */; };
+		0295DD5699A7FB4435A08D95 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 016933B202E151EF9138E7BF /* RootView.swift */; };
+		818C4F1E0503704B7C6773AD /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9F2150E39AD8D17AA4BA72C /* HomeView.swift */; };
+		3F8CC07D3A47C958B13F5EC2 /* DriveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B4511822EC1E24E3C9742DD /* DriveView.swift */; };
+		1D89BD5A620A2FBF0B2D19A4 /* GameOverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010E369907BE8774CD83AB2C /* GameOverView.swift */; };
+		3F38270EEB289C9C60BBDF80 /* shift.wav in Resources */ = {isa = PBXBuildFile; fileRef = 91AAB8305D8E4683B74B7534 /* shift.wav */; };
+		FA6BC35227BC5B8C686B1FE7 /* crash.wav in Resources */ = {isa = PBXBuildFile; fileRef = B4E8FEEC4E5232EDF253CF32 /* crash.wav */; };
+		7D1DBA83F5517888388F38D2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F4520D96AC0EDB42E750BB2B /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A344A7DA64F90303F213AF1F /* FortunerRacerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "FortunerRacerApp.swift"; path = "FortunerRacerApp.swift"; sourceTree = "<group>"; };
+		B818C09D146BCD5F0B7580A1 /* Vehicle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Vehicle.swift"; path = "Models/Vehicle.swift"; sourceTree = "<group>"; };
+		DC3F1C2B530718BF04778535 /* CarPhysics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CarPhysics.swift"; path = "Models/CarPhysics.swift"; sourceTree = "<group>"; };
+		8D135B5894780785973C2B63 /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GameState.swift"; path = "Models/GameState.swift"; sourceTree = "<group>"; };
+		C97846C75F3ECEE686C33EFB /* CarTextures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CarTextures.swift"; path = "Scenes/CarTextures.swift"; sourceTree = "<group>"; };
+		1B04A72E72C7041FEDC508F8 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GameScene.swift"; path = "Scenes/GameScene.swift"; sourceTree = "<group>"; };
+		016933B202E151EF9138E7BF /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "RootView.swift"; path = "Views/RootView.swift"; sourceTree = "<group>"; };
+		E9F2150E39AD8D17AA4BA72C /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "HomeView.swift"; path = "Views/HomeView.swift"; sourceTree = "<group>"; };
+		9B4511822EC1E24E3C9742DD /* DriveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DriveView.swift"; path = "Views/DriveView.swift"; sourceTree = "<group>"; };
+		010E369907BE8774CD83AB2C /* GameOverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GameOverView.swift"; path = "Views/GameOverView.swift"; sourceTree = "<group>"; };
+		91AAB8305D8E4683B74B7534 /* shift.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "shift.wav"; path = "Audio/shift.wav"; sourceTree = "<group>"; };
+		B4E8FEEC4E5232EDF253CF32 /* crash.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "crash.wav"; path = "Audio/crash.wav"; sourceTree = "<group>"; };
+		F4520D96AC0EDB42E750BB2B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		12F1C9823B7D241C34392D7F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "Info.plist"; sourceTree = "<group>"; };
+		991AAE8C229E4DB58CEF73A0 /* FortunerRacer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FortunerRacer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		518DA81DB9B99529C0C0AEBE = {
+			isa = PBXGroup;
+			children = (
+				82CF2A43A7100F086D7FCFDD /* FortunerRacer */,
+				547D009064F7C3F13BEF3460 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		547D009064F7C3F13BEF3460 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				991AAE8C229E4DB58CEF73A0 /* FortunerRacer.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		82CF2A43A7100F086D7FCFDD /* FortunerRacer */ = {
+			isa = PBXGroup;
+			children = (
+				A344A7DA64F90303F213AF1F /* FortunerRacerApp.swift */,
+				B818C09D146BCD5F0B7580A1 /* Vehicle.swift */,
+				DC3F1C2B530718BF04778535 /* CarPhysics.swift */,
+				8D135B5894780785973C2B63 /* GameState.swift */,
+				C97846C75F3ECEE686C33EFB /* CarTextures.swift */,
+				1B04A72E72C7041FEDC508F8 /* GameScene.swift */,
+				016933B202E151EF9138E7BF /* RootView.swift */,
+				E9F2150E39AD8D17AA4BA72C /* HomeView.swift */,
+				9B4511822EC1E24E3C9742DD /* DriveView.swift */,
+				010E369907BE8774CD83AB2C /* GameOverView.swift */,
+				91AAB8305D8E4683B74B7534 /* shift.wav */,
+				B4E8FEEC4E5232EDF253CF32 /* crash.wav */,
+				F4520D96AC0EDB42E750BB2B /* Assets.xcassets */,
+				12F1C9823B7D241C34392D7F /* Info.plist */,
+			);
+			path = FortunerRacer;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* FortunerRacer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 354589B28580510B6EC24620 /* Build configuration list for PBXNativeTarget "FortunerRacer" */;
+			buildPhases = (
+				F2AB5FB218DA8B84623F4557 /* Sources */,
+				4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */,
+				55B558C7EF820E6E00E5993B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FortunerRacer;
+			productName = FortunerRacer;
+			productReference = 991AAE8C229E4DB58CEF73A0 /* FortunerRacer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 1F4E3D13C2320EDA50221924 /* Build configuration list for PBXProject "FortunerRacer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 518DA81DB9B99529C0C0AEBE;
+			productRefGroup = 547D009064F7C3F13BEF3460 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* FortunerRacer */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		55B558C7EF820E6E00E5993B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3F38270EEB289C9C60BBDF80 /* shift.wav in Resources */,
+				FA6BC35227BC5B8C686B1FE7 /* crash.wav in Resources */,
+				7D1DBA83F5517888388F38D2 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F2AB5FB218DA8B84623F4557 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				330A738E5EFB3362BCFA1187 /* FortunerRacerApp.swift in Sources */,
+				92D510D06CF1B002C3E4099B /* Vehicle.swift in Sources */,
+				16F6CF6AD7F4DABC844AC6EB /* CarPhysics.swift in Sources */,
+				3EEBF23BDC54230B6F654438 /* GameState.swift in Sources */,
+				ED069EAE34DCB73E67287549 /* CarTextures.swift in Sources */,
+				755C5B52C218294283719ED7 /* GameScene.swift in Sources */,
+				0295DD5699A7FB4435A08D95 /* RootView.swift in Sources */,
+				818C4F1E0503704B7C6773AD /* HomeView.swift in Sources */,
+				3F8CC07D3A47C958B13F5EC2 /* DriveView.swift in Sources */,
+				1D89BD5A620A2FBF0B2D19A4 /* GameOverView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		DCFB30EAE59D6917CE906371 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		37CDDD61FED8A39EEA88C0F9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		331C5106741EE8E14B752D88 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FortunerRacer/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.fortunerracer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		256639833029BCA847F093AE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FortunerRacer/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.fortunerracer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1F4E3D13C2320EDA50221924 /* Build configuration list for PBXProject "FortunerRacer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DCFB30EAE59D6917CE906371 /* Debug */,
+				37CDDD61FED8A39EEA88C0F9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		354589B28580510B6EC24620 /* Build configuration list for PBXNativeTarget "FortunerRacer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				331C5106741EE8E14B752D88 /* Debug */,
+				256639833029BCA847F093AE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
